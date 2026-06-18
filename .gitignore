@@ -1,0 +1,30 @@
+# ---- Personal / machine-specific (DO NOT COMMIT) ----
+# Virtual environment: contains absolute paths with your Windows username.
+.venv/
+venv/
+env/
+
+# PyInstaller build artifacts: the .spec and build logs embed absolute paths
+# (C:\Users\<you>\...). The .exe is large — distribute it via GitHub Releases,
+# not committed to the repo.
+build/
+dist/
+*.spec
+
+# Python caches / bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Converted output (your documents may be private)
+*.md
+!README.md
+!THIRD_PARTY_NOTICES.md
+
+# Editor / OS junk
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
